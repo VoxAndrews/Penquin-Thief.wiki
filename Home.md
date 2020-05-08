@@ -4,7 +4,7 @@ Welcome to the _**Penguin Thief Project Wiki**_!
 
 Here you will find information regarding our _**Creative Media Project (CRE311)**_ Assignment _**Penguin Thief**_.
 
-## PROJECT DESCRIPTION
+## Project Description
 
 Penguin Thief is a game where you play as a small Penguin who wants to try to make his home look that little bit nicer. It is a _**Stealth/Puzzle game**_ where the player has to sneak through an old Antique Warehouse to steal various items for his home back at the Zoo. There is however a Security Guard stalking the halls who is trying to catch you, and if he does, he will send you back to the Zoo.
 
