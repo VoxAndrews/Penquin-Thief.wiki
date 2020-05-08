@@ -1,6 +1,8 @@
 # Gameplay
 
 ## Visual Investigations
+_**NOTE:**_ This Visual Investigation was made at the beginning of the Development stage. Aspects of the Game's Design may have changed from this initial investigation.
+
 ![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e6f5c44c2d7b96418a6b86b/6c7d667734d0d406596b1f6107f54f87/Visual_Investigation_-_Gameplay.jpg)
 A lot of ideas have been thrown around for how the game should play, and I think it would be a good idea to have some examples given from other titles to better provide an idea as to what we mean. It's better to look to other titles then to reinvent the wheel, of course not stealing the ideas outright but building and iterating on them to create something new and exciting.
 
