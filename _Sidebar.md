@@ -1,8 +1,6 @@
 **Home**
 * [Welcome](https://github.com/Maige12/Penquin-Thief/wiki#penguin-thief-project-wiki)
 * [Project Description](https://github.com/Maige12/Penquin-Thief/wiki#project-description)
-* [Targeted Audience](https://github.com/Maige12/Penquin-Thief/wiki/Targeted-Audience#targeted-audience)
-    * [Personas](https://github.com/Maige12/Penquin-Thief/wiki/Targeted-Audience#personas)
 
 **Art Information**
 * [Story & Characters](https://github.com/Maige12/Penquin-Thief/wiki/Story-&-Characters#story--characters)
@@ -55,3 +53,5 @@
 **Technical Information**
 * [Technical Rundown](https://github.com/Maige12/Penquin-Thief/wiki/Technical-Rundown#technical-rundown)
     * [NPC Behaviour & AI](https://github.com/Maige12/Penquin-Thief/wiki/Technical-Rundown#non-playable-character-npc-behaviour--artificial-intelligence-ai)
+* [Targeted Audience](https://github.com/Maige12/Penquin-Thief/wiki/Targeted-Audience#targeted-audience)
+    * [Personas](https://github.com/Maige12/Penquin-Thief/wiki/Targeted-Audience#personas)
