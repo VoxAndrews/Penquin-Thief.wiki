@@ -1,0 +1,17 @@
+# Technical Description
+
+Having a description on the Technical side of the project helps aid us in our development of Scripts for AI Behaviour, Player Interaction, Shaders and so-on. This section is dedicated to giving basic descriptions of more technical aspects of our project.
+
+## Non-Playable Character (NPC) Behaviour & Artificial Intelligence (AI)
+
+The main NPC that will exist within penguin is the omnipresent “nightguard” who will be patrolling the store at nighttime. The guard will have 3 major behavioural scripts which will decide his behaviour, these being the “Aware”, “Unaware” and “Unaware2”. At the start of each level, the guard will start on the “Unaware” behaviour. The guard will walk along a set path and will have a slow speed. The guard's radius for detecting sound in this state will also have a lower multiple.  If the player makes a sound large enough for the guard to hear it or the player’s detection box is within the guard's vision cone, the guard will switch to “Aware” behaviour, and start to chase the player. Whilst in Aware mode the guard is faster than the penguin, putting emphasis on outsmarting, rather than outrunning. 
+
+If the player is a certain distance away from the guard, the guard will move along the path back towards the player in an attempt to keep the tension high. This is only done when the guard is very far away from the player, as strategic movement is encouraged through the design of the game and making the guard erratic would disservice this design philosophy. Several elements of the guard's AI can be tweaked to increase difficulty, such as the vision, hearing and speed. However, until balance testing is completed at the later stages of development, it is impossible to know what exact values will be needed at this point in time.
+
+By programming the guard to be faster than the penguin it also will lower the intelligence needed by the A.I. This ensures that the encounters with the guard will be quick, as the guard will either catch the penguin, or the player will escape, ending the encounter. The main way the player will escape is through strategic “Choke Points” in which the player will be able to fit through but the guard won’t. These chokepoints are specifically flagged, and when the night guard collides with one, it will return him to an “Unaware” state. This can potentially be improved in later builds by adding an additional animation and sound effect, to make it seem like the guard is more organically giving up the chase. 
+
+“Aware 2” is very similar to the initial aware script with the difference that the night guard has more aggressive movements and an altered path. This behaviour initiates after the player has 2 or more encounters with the guard and escapes. In later levels, the guard will also default to this state. Aware 2 exists to make the game have more tension after repeated encounters with the guard, this will keep the experience fresh, and stop the game getting boring. 
+
+Another potential addition to the NPC’s AI is changing the size of its detection radius depending on the light level, however, at this point in time, it is a stretch goal and not part of the core gameplay.
+
+Information Compiled by _**Simon Joshua Roach**_
