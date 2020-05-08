@@ -43,7 +43,7 @@
         * [Sliding](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#sliding)
     * [How The Player Will Interact With In-Game Assets](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#how-the-player-will-interact-with-in-game-assets)
     * [Working Function of Interactable Items](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#working-function-of-interactable-items)
-    * [Difficulties and Challenges for Player](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#difficulties--challenges)
+    * [Difficulties and Challenges for Player](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#difficulties--challenges-for-player)
     * [Win/Lose Conditions](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#winlose-conditions)
     * [Player Movements](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#player-movements)
         * [List of Items](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#list-of-items)
