@@ -1,4 +1,4 @@
-# Asset List
+# 3D Asset List
 
 Currently, there are a few assets needed to be made for the game. We have decided to add them to a list which we can edit at any time, which will allow us to keep track of what is finished and what isn't. The list is split into various categories, these being:
 * _**Assets**_
