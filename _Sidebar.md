@@ -42,3 +42,7 @@
         * [Items](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#items)
         * [Avatar](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#avatar)
     * [Game Modes](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#game-modes)
+
+**Technical Information**
+* [Technical Rundown](https://github.com/Maige12/Penquin-Thief/wiki/Technical-Rundown#technical-rundown)
+    * [NPC Behaviour & AI](https://github.com/Maige12/Penquin-Thief/wiki/Technical-Rundown#non-playable-character-npc-behaviour--artificial-intelligence-ai)
