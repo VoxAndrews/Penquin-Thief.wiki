@@ -1,6 +1,8 @@
 **Home**
 * [Welcome](https://github.com/Maige12/Penquin-Thief/wiki#penguin-thief-project-wiki)
 * [Project Description](https://github.com/Maige12/Penquin-Thief/wiki#project-description)
+* [Targeted Audience](https://github.com/Maige12/Penquin-Thief/wiki/Targeted-Audience#targeted-audience)
+    * [Personas](https://github.com/Maige12/Penquin-Thief/wiki/Targeted-Audience#personas)
 
 **Art Information**
 * [Story & Characters](https://github.com/Maige12/Penquin-Thief/wiki/Story-&-Characters#story--characters)
@@ -28,19 +30,26 @@
 **Gameplay Information**
 * [Project Goals](https://github.com/Maige12/Penquin-Thief/wiki/Project-Goals#project-goals)
     * [Design Pillars](https://github.com/Maige12/Penquin-Thief/wiki/Project-Goals#design-pillars)
+    * [Our Vision](https://github.com/Maige12/Penquin-Thief/wiki/Project-Goals#our-vision)
     * [First 5 Minutes](https://github.com/Maige12/Penquin-Thief/wiki/Project-Goals#first-5-minutes)
 * [Gameplay](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#gameplay)
     * [Visual Investigations](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#visual-investigations)
+    * [Goal of the Game](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#goal-of-the-game)
     * [Mechanics](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#mechanics)
         * [Looting (Core Mechanic)](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#looting-core-mechanic)
         * [Night Guard](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#night-guard)
         * [Inventory Management](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#inventory-management)
         * [Score System](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#score-system)
         * [Sliding](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#sliding)
+    * [How The Player Will Interact With In-Game Assets](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#how-the-player-will-interact-with-in-game-assets)
+    * [Working Function of Interactable Items](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#working-function-of-interactable-items)
+    * [Difficulties and Challenges for Player](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#difficulties--challenges)
+    * [Win/Lose Conditions](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#winlose-conditions)
     * [Player Movements](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#player-movements)
         * [List of Items](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#list-of-items)
         * [Items](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#items)
         * [Avatar](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#avatar)
+    * [User Interface](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#user-interface-ui)
     * [Game Modes](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#game-modes)
 
 **Technical Information**
