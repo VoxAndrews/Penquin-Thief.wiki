@@ -1,16 +1,16 @@
 # Art Inspirations
 
 Inspiration for this project came from a multitude of places, including the Gaming and Film industry. We wanted to make this an exciting game from the Gameplay to the Art Style and wanted to be able to have an Art Style which complimented said Gameplay. In the end, we came up with a few areas of inspiration, those being:
-* ## Tim Burton Films/Luigi's Mansion
+* ### Tim Burton Films/Luigi's Mansion
     * Not only for their art styles which take advantage of sharp angles and bold curves, but also their senses of humour, which inspired us to aim for a Goofy Horror/Thriller Theme for the game.
-* ## Low-Poly Games
+* ### Low-Poly Games
     * With there being considerable popularity for Low-Poly game projects at the moment, we decided that we would take advantage and try to make our game in a Low-Poly style. Inspired by past games on the PlayStation 1, Nintendo 64, and even newer Low-Poly projects, we thought it would be an excellent fit for the Tim Burton-esk style that we were going for. With Low-Poly inherently relying on the stylized design of props and characters to visually stand out, it was a fitting style to run with.
-* ## Wallace & Gromit
+* ### Wallace & Gromit
     * For those of you who might not be aware, one of the series's short films, entitled The Wrong Trousers, featured an evil Penguin who was bent on stealing aq priceless jewel from a museum. This was the initial inspiration for the Penguin character, giving us the idea for him to take various items from the store.
-* ## Penguins of Madagascar
+* ### Penguins of Madagascar
     * Another inspiration for the Penguin character, Penguins of Madagascar features a team of well-trained spy penguins who go on various covert operations. We took heavy inspiration in regards to how the Penguin would play from this concept, giving us ideas for his abilities and usable items.
 
-# Visual Investigations
+## Visual Investigations
 _**NOTE:**_ These Visual Investigations were made at the beginning of the Development stage. Aspects of the Game's Design may have changed from these initial investigations.
 
 ![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e6f5c44c2d7b96418a6b86b/bf4ad0db2b63e1ffb5fdf4ea59f6e1bb/Illustrator_QVp4oK7Rv5.jpg)
