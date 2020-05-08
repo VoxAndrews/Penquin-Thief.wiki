@@ -117,9 +117,9 @@ These conditions could be altered slightly however, depending on any new modes t
 ### List of Items
 * The list will be tucked away from the screen. When the player presses Shift, the list will unfold into the frame and display the list of Items. Afterwards, the animation is reversed when the player tucks the list away.
 * Items that have been delivered will have its name pop up at the top of the screen, where a line will be drawn across its name before it fades out. The player can summon the list and see the delivered Item has been crossed out. 
-### Items
+### Collectable Items
 * There are slots at the bottom left of the screen that will show what Items the player currently has equipped. 
-### Avatar
+### Player Avatar
 * An Avatar of the Penguin is displayed on the bottom right side of the screen. This avatar will mimic the player's movements and abilities. This will be a separate model/animation so that the player can see what they look like. This is mainly used for when the player starts putting equipment on the Penguin, like top hats or small capes.
  
 ## GAME MODES
