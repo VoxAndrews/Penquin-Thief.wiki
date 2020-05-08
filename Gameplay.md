@@ -82,7 +82,7 @@ Used on certain structures that have screws in them. There is a regular Phillips
 _*Only two Interactable items can be carried at once on the penguin. Other items must be left back at den or wherever the player drops the item._ (Subject to change)
 
 
-## DIFFICULTIES & CHALLENGES
+## DIFFICULTIES & CHALLENGES FOR PLAYER
 The main difficulties the player will be facing is best defined as a series of questions/thoughts from the player:
 1.	How do I obtain this item that is unreachable from where I am?
 2.	Am I making too much sound?
