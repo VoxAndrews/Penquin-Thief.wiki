@@ -28,6 +28,5 @@ Night Guard Model Sheet created by _**Michael Cipriano**_
 Height Chart created by _**Michael Cipriano**_
 
 ## UI Concepts (Initial Sketches/Brainstorming)
-![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d857206f72f0f4cab58/60041a9ee309a7c8e86518170e772160/UI_Designs_-_02-04-2020-1.jpg)
-
+![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d857206f72f0f4cab58/85b17669ab917cf5745f3f043c161f02/UI_Designs_-_02-04-2020-1.png)
 UI Mockups (1) created by _**Darcy Wilson**_
