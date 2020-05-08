@@ -43,5 +43,3 @@ Pitch Map Mockup created by _**Michael Cipriano**_
 With there being a large number of options when it came to UI Designs, it was best to create mockups of each in Illustrator and see how they functioned on a Mock Screen. Each "screen" was made in a 4:3 Ratio as if it fits in that Ratio, it would fit in 16:9. Each one was a test of Sound, Sight, Item Collection and Item usage mechanics, seeing where it would be best for them to be placed and which would be most easily understood visually. In the end, we ended up with a combination of the placement of Option 5 and the sizing of Option 6 as the best choice.
 
 UI Screen Mockups created by _**Darcy Wilson**_
-
-![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d8de89b2d1ca7444b56/6326477fdd974acc150747056d04b8d3/Menu_Brainstorm.jpg)
