@@ -13,7 +13,7 @@ The Design Pillars are the foundation meant to guide the team on how the game an
 * _**What did I just see?**_
     * Items, layout; the world in general should be bizarre and unexpected, offering many ludicrous elements that mix together cohesively. Almost like an “imaginarium”, the player should be drawn to the environment and question the preposterous nature of it all whilst being equally amused. It will be a singular large map, broken into smaller sections (Metroid Prime-esque)
 
-## OUR VISION
+## Our Vision
 ### **What The Game Is**
 
 A third person stealing, puzzle game where the player, the penguin, navigates the late-night aisles of the antique store to “borrow” items to take back to his abode for some added style, whilst avoiding a rather unpredictable night guard.
