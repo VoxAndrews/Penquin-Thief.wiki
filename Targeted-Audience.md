@@ -48,3 +48,4 @@ Wholesome, occasional Fortnite player. Bullied at school.
 ![Greg_personaCard](https://user-images.githubusercontent.com/64487293/81416471-5bc79480-917c-11ea-879a-dfff30b9b61e.png)
 
 
+Personas created by _**Team Penguini**_ and Cards assembled by _**Michael Cipriano**_
