@@ -1,5 +1,5 @@
 # Targeted Audience
-Targeted Audience: 13+, appealing to most ages; mainly young adults.
+**Targeted Audience:** 13+, appealing to most ages; mainly young adults.
 
 ## PERSONAS
 **PERSONA CARDS further below**
