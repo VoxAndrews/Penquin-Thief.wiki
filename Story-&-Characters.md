@@ -12,5 +12,5 @@ _**Night Guard**_ Concept Created by _**Michael Cipriano**_
 ![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e6f5d6438770c71b079af17/c63a09add3ca7f93708c41daa9105895/P1.jpg)
 _**Penguin**_ Concept Created by _**Michael Cipriano**_
 
-## Story:
+## Story
 One evening, the Penguin was in his enclosure, lying back and watching the roof of his small igloo. In the distance, he could hear a noise, so he moved out of his igloo to find out what it was. It was the enclosures Security Guard, fast asleep with the TV being left on, the Penguin staring at it intently. Informercials came into sight, showering the Penguin with imagery of furniture, appliances, and those singing fish you put on the wall. He looked back at his igloo, seeing how drab and boring it was, being somewhat disappointed. He decided that night; he would spruce up his home, and make it something he could be proud of. During that same night, he snuck out of the Zoo, making his way through the quiet night streets of the city before coming to a shop. He could see through the window it had all kinds of items, everything he wanted and more, and at this point, he knew what he had to do.
