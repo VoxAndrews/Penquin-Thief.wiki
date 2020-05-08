@@ -53,5 +53,7 @@
 **Technical Information**
 * [Technical Rundown](https://github.com/Maige12/Penquin-Thief/wiki/Technical-Rundown#technical-rundown)
     * [NPC Behaviour & AI](https://github.com/Maige12/Penquin-Thief/wiki/Technical-Rundown#non-playable-character-npc-behaviour--artificial-intelligence-ai)
-* [Targeted Audience](https://github.com/Maige12/Penquin-Thief/wiki/Targeted-Audience#targeted-audience)
-    * [Personas](https://github.com/Maige12/Penquin-Thief/wiki/Targeted-Audience#personas)
+* [Target Audience](https://github.com/Maige12/Penquin-Thief/wiki/Target-Audience#target-audience)
+    * [Personas](https://github.com/Maige12/Penquin-Thief/wiki/Target-Audience#personas)
+        * [Emily](https://github.com/Maige12/Penquin-Thief/wiki/Target-Audience#emily)
+        * [Greg](https://github.com/Maige12/Penquin-Thief/wiki/Target-Audience#greg)
