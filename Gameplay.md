@@ -18,7 +18,7 @@ These are just some ideas as to what could be included with the gameplay, some m
 Gameplay Visual Investigation created by _**Darcy Wilson**_
 
 ## Mechanics
-### Core Mechanic: Looting
+### Looting (Core Mechanic)
 * Steal items and return them to the den without being caught. 
 * Each area will have a list of items the Penguin needs to loot. These items are typically locked behind a puzzle or placed in a spot that requires some low-level parkour to get to. These puzzles aren’t exactly puzzles but are simple rudimentary obstacles that will mostly require items and tools scattered around the map.
 * Once the Penguin has completed the puzzle or has reached the item, they now have to somehow drag the item to the starting area so that it can cross that item off its list.
