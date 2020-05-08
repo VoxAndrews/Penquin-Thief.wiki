@@ -48,7 +48,7 @@ Anyone can play this game. A basic understanding of computer/controller controls
 ### Sliding
 * The Penguin can hop forward and slide on its belly, which gives it a boost in the direction it is facing. The speed of the slide is decreased the longer the penguin is on the belly, though other methods such as soap or wet floors can help prolong the speed of the slide. 
 
-## HOW PLAYER WILL INTERACT WITH IN-GAME ASSETS
+## HOW THE PLAYER WILL INTERACT WITH IN-GAME ASSETS
 
 The player will be able to interact with assets in the game in the following ways: 
 -	_Picking up objects_ – most importantly the required items for the penguin’s home and the interactable items. 
