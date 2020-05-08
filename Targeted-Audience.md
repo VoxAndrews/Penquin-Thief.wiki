@@ -2,6 +2,8 @@
 Targeted Audience: 13+, appealing to most ages; mainly young adults.
 
 ## PERSONAS
+**PERSONA CARDS further below**
+
 ### **Emily**
 
 **Age:** 22   
