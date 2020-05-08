@@ -13,6 +13,7 @@ Currently, there are a few assets needed to be made for the game. We have decide
 As time goes on, this list will be filled in and added to, the link below will give _**VIEW ONLY**_ access so you may see what is finished and what needs to be worked on.
 
 # [_**Asset List**_](https://docs.google.com/spreadsheets/d/1adzVtHdsdioItrwu2JSVz8nShIR8-VPxIyWJNdjuZNg/edit?usp=sharing)
+Asset List Compiled by _**Linda Olsen**_
 
 ## Current Asset Examples:
 ![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5eb52f6f88f17d6ade0f5353/15f31ad738c2b052105e7223e2f89862/shelves.png)
