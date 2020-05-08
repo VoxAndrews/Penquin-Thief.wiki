@@ -13,7 +13,35 @@ The Design Pillars are the foundation meant to guide the team on how the game an
 * _**What did I just see?**_
     * Items, layout; the world in general should be bizarre and unexpected, offering many ludicrous elements that mix together cohesively. Almost like an “imaginarium”, the player should be drawn to the environment and question the preposterous nature of it all whilst being equally amused. It will be a singular large map, broken into smaller sections (Metroid Prime-esque)
 
-Design Pillars compiled by _**Team Penguini**_
+## OUR VISION
+### **What The Game Is**
+
+A third person stealing, puzzle game where the player, the penguin, navigates the late-night aisles of the antique store to “borrow” items to take back to his abode for some added style, whilst avoiding a rather unpredictable night guard.
+
+**Camera Viewpoint**
+
+Third Person camera situated behind penguin. Given the player is a penguin, there will be a low angle perspective when facing the large, towering nightguard as the player is forced to look up. Essentially the world will seem much bigger through the eyes of the penguin, making everything large in-game. This is to create an air of uncertainty and unease, as the player wanders the store at the dead of night, unaware of what’s lurking in the shadows. Akin to something like Plants vs. Zombies: Garden Warfare, where the camera follows behind the character throughout gameplay, this camera viewpoint would similarly be implemented into our own game.
+
+**Themes**
+-	Wacky and ludicrous
+-	Puzzle 
+-	Hide and Seek 
+-	Platformer
+
+### **What we DON’T want**
+
+* Some generic stealing simulator that offers no stimulus to the player. We don’t want the player to feel like they are bored or that the game is too easy.
+  
+* The player to feel confused with controls when playing the game.
+ 
+* The player to feel forced into playing a certain way. For instance, being locked into choosing only one path to an item; the additional interactable items like the grapple gun and reaching claw are intended to prevent this. 
+
+This game **ISN’T** _Untitled Goose Game_. There is a clearly defined goal from the beginning of the game and the player does not simply play to make a ruckus. 
+
+This game **ISN’T** a horror game. Although inspired by elements that are designed to be creepy, the core theme of this game is meant to be wacky and fun. The creepy elements are a style choice that was done for atmosphere and for creating a suspense that satisfies the player as they traverse this bizarre world as a penguin who is obviously out of place.
+
+
+Design Pillars and Our Vision compiled by _**Team Penguini**_
 
 ## First 5 Minutes
 Firstly, the player will see the 'Made with Unity' Splash Screen, followed by the Development Team's Logo. After that, the player will be taken to the Menu Screen where they can select their Game File, Options or Exit the game. The Menu will be represented with a 3D Scene in the Store to give them a first view of what the game will look like. After selecting an Empty Save File, the player will be given a short in-game cutscene showing the Penguin making their way from the Zoo to the Store. This cutscene will only play for New Game Files and will not play every time a player enters the game. With a New Game File, this initial startup before gameplay may take around 4 to 5 minutes, without it, it should be 1 or 2 minutes before gameplay starts.
