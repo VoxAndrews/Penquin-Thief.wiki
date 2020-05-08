@@ -1,5 +1,7 @@
 # Project Goals
-A project like this needs goals to strive towards, and this is a short description of what those goals are. From the first five minutes of gameplay to how the game itself will be designed, this section will outline what the overall Goals when developing this project will be.
+A project like this needs goals to strive towards, and this is a short description of what those goals are. From the first five minutes of gameplay to how the game itself will be designed, this section will outline what our overall goals are for this project.
+
+
 
 ## Design Pillars
 The Design Pillars are the foundation meant to guide the team on how the game and it's overall gameplay are ultimately going to be designed. There are three primary pillars, which should be referenced continually by the team throughout production when designing art assets, making gameplay choices or altering any aspect of the game. This ensures a smooth development cycle, as if someone is struggling to make a decision concerning design, then they can refer back to these three tenets as a reminder of what the game should be.
