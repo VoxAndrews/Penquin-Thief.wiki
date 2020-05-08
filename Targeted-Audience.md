@@ -21,7 +21,9 @@ Child at heart, slightly geeky.
 
 **Dislikes:** Sport, hiking.
 
+
 ![](![Emily_personaCard](https://user-images.githubusercontent.com/64487293/81416146-e8be1e00-917b-11ea-972c-b35f70634bb2.png))
+
 
 ### Greg
 **Age:** 13 
@@ -42,6 +44,6 @@ Wholesome, occasional Fortnite player. Bullied at school.
 **Dislikes:** Breaking rules, bullies, house chores, Minecraft Griefers. 
 
 
-
+![Greg_personaCard](https://user-images.githubusercontent.com/64487293/81416471-5bc79480-917c-11ea-879a-dfff30b9b61e.png)
 
 
