@@ -10,11 +10,4 @@ Penguin Thief is a game where you play as a small Penguin who wants to try to ma
 
 Similarly to games like _**Metal Gear Solid**_, there will be Stealth functionality, such as Sight and Sound Mechanics. And similarly to games like _**Metroid Prime**_, there will be a hybrid progression and tutorial system when items are found. For instance, an item is collected, the player is placed into a situation where they need to use it, forcing them to learn it, the new section opens up which requires Item. The Art Style will be a similarly goofy horror style to _**Luigi's Mansion**_, with the Low Poly look of modern Low Poly game projects.
 
-## Core Project Pillars
-
-* _**Stealth**_
-    * Feeling of Weakness/Helplessness (Minute Existence, Low Angle Perspective, Feeling of Disempowerment)
-* _**Choice**_
-    * Varied but straightforward decisions, a range of possibilities with gameplay choices
-* _**Centralisation**_
-    * Large singular map, broken into smaller sections (Metroid Prime-esk)
+## To Navigate the Wiki, use the Side-Bar!
