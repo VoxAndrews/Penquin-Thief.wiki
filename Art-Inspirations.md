@@ -11,6 +11,8 @@ Inspiration for this project came from a multitude of places, including the Gami
     * Another inspiration for the Penguin character, Penguins of Madagascar features a team of well-trained spy penguins who go on various covert operations. We took heavy inspiration in regards to how the Penguin would play from this concept, giving us ideas for his abilities and usable items.
 
 # Visual Investigations
+_**NOTE:**_ These Visual Investigations were made at the beginning of the Development stage. Aspects of the Game's Design may have changed from these initial investigations.
+
 ![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e6f5c44c2d7b96418a6b86b/bf4ad0db2b63e1ffb5fdf4ea59f6e1bb/Illustrator_QVp4oK7Rv5.jpg)
 Visual Investigation created by _**James Nguyen**_
 
