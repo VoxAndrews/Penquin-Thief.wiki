@@ -38,14 +38,8 @@ Pitch Map Mockup created by _**Michael Cipriano**_
 
 ## UI Concepts (Sketches)
 
-![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d857206f72f0f4cab58/48ca01e41b0f2558045aa447058dfc1d/UI_Designs_-_02-04-2020-1.gif)
-UI Mockup Sketches 1 created by _**Darcy Wilson**_
-
-![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d857206f72f0f4cab58/390979b3282f4e83240b4501f1d07261/UI_Designs_-_02-04-2020-2.png)
-UI Mockup Sketches 2 created by _**Darcy Wilson**_
-
-![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d857206f72f0f4cab58/5239c95d958e98baa84b193d59875856/UI_Designs_-_02-04-2020-3.png)
-UI Mockup Sketches 3 created by _**Darcy Wilson**_
+![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d857206f72f0f4cab58/94daa2e9bb401895d37a7ba6bdbfcf21/Untitled-1.png)
+UI Mockup Sketches created by _**Darcy Wilson**_
 
 ## UI Concepts (Screen Mockups)
 
