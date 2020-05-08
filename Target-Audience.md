@@ -1,4 +1,4 @@
-# Targeted Audience
+# Target Audience
 **Targeted Audience:** 13+, appealing to most ages; mainly young adults.
 
 ## PERSONAS
