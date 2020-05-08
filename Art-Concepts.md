@@ -27,6 +27,15 @@ Night Guard Model Sheet created by _**Michael Cipriano**_
 ![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5eb25592e0d14649c39c4544/d98c6e6a33f851143d1cff293f4e92cd/HeightChart_3.png)
 Height Chart created by _**Michael Cipriano**_
 
+## Map Concepts (Initial Concepts)
+_**NOTE:**_ These first two mockups were made during the _**Pitch Stage**_ of development. They are being referenced here for the sake of showing where the development started.
+
+![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e6f5d4b993d2c05f4cb4888/834efcfb252d2b2515a090a1da61750c/Level_mockUp_PenguinThief.png)
+Pitch Level Mockup created by _**Michael Cipriano**_
+
+![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e6f5d4b993d2c05f4cb4888/813b79df3021321691358aaec9f52b95/Map_mockUp_PenguinThief.png)
+Pitch Map Mockup created by _**Michael Cipriano**_
+
 ## UI Concepts (Screen Mockups)
 
 ![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d857206f72f0f4cab58/8daf3bf063b7bd45707c134200ba1ddc/uiMockupGroup1.png)
