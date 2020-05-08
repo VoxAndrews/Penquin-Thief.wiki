@@ -52,8 +52,8 @@
     * [Win/Lose Conditions](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#winlose-conditions)
     * [Player Movement](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#player-movement)
         * [List of Items](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#list-of-items)
-        * [Items](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#items)
-        * [Avatar](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#avatar)
+        * [Collectable Items](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#collectable-items)
+        * [Player Avatar](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#player-avatar)
     * [User Interface](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#user-interface-ui)
     * [Game Modes](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#game-modes)
 
