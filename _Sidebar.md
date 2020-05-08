@@ -45,7 +45,7 @@
     * [Working Function of Interactable Items](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#working-function-of-interactable-items)
     * [Difficulties and Challenges for Player](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#difficulties--challenges-for-player)
     * [Win/Lose Conditions](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#winlose-conditions)
-    * [Player Movements](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#player-movements)
+    * [Player Movement](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#player-movement)
         * [List of Items](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#list-of-items)
         * [Items](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#items)
         * [Avatar](https://github.com/Maige12/Penquin-Thief/wiki/Gameplay#avatar)
