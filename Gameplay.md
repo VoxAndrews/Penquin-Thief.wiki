@@ -18,14 +18,14 @@ These are just some ideas as to what could be included with the gameplay, some m
 Gameplay Visual Investigation created by _**Darcy Wilson**_
 
 ## Mechanics
+### Core Mechanic: Looting
+* Steal items and return them to the den without being caught. 
+* Each area will have a list of items the Penguin needs to loot. These items are typically locked behind a puzzle or placed in a spot that requires some low-level parkour to get to. These puzzles aren’t exactly puzzles but are simple rudimentary obstacles that will mostly require items and tools scattered around the map.
+* Once the Penguin has completed the puzzle or has reached the item, they now have to somehow drag the item to the starting area so that it can cross that item off its list.
+    * The roaming Night Guard will be a key factor in shaping the method by which the player gets the item back to the starting area.
 ### Night Guard
 * The whole game will have one night guard that roams the map, which will add pressure for the penguin to sneak around and complete his objectives.
 * Players will have to either sneak around the Night Guard, lure him away or trip him over with things to continue with their objective. 
-
-### Looting
-* Each area will have a list of Items the Penguin needs to loot. These Items are typically locked behind a puzzle or placed in a spot that requires some low-level parkour to get to. These puzzles aren’t exactly puzzles but are simple rudimentary obstacles that will mostly require Items and tools scattered around the map.
-* Once the Penguin has completed the puzzle or has reached the Item, it now has to somehow drag the Item to the starting area so that it can cross that item off its list.
-    * The roaming Night Guard will play into how the player will get this item to the end. 
 
 ### Inventory Management
 * The Penguin will not have any inventory, instead, the Penguin will have to tackle the task of managing multiple Items with only two flippers. This will lead to players being forced to plan ahead otherwise they’ll be running all over the place to fetch items they didn’t bring with them. 
