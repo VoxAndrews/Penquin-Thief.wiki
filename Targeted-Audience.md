@@ -21,7 +21,7 @@ Child at heart, slightly geeky.
 
 **Dislikes:** Sport, hiking.
 
-
+![](![Emily_personaCard](https://user-images.githubusercontent.com/64487293/81416146-e8be1e00-917b-11ea-972c-b35f70634bb2.png))
 
 ### Greg
 **Age:** 13 
