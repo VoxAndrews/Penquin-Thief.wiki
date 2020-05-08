@@ -26,6 +26,6 @@
     * [Current Asset Examples](https://github.com/Maige12/Penquin-Thief/wiki/3D-Asset-List#current-asset-examples)
 
 **Gameplay Information**
-* [Project Goals](* [3D Asset List](https://github.com/Maige12/Penquin-Thief/wiki/3D-Asset-List#3d-asset-list))
+* [Project Goals](https://github.com/Maige12/Penquin-Thief/wiki/3D-Asset-List#3d-asset-list)
     * [Design Pillars](https://github.com/Maige12/Penquin-Thief/wiki/Project-Goals#design-pillars)
     * [First 5 Minutes](https://github.com/Maige12/Penquin-Thief/wiki/Project-Goals#first-5-minutes)
