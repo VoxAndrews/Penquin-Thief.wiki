@@ -1,4 +1,4 @@
-# Technical Description
+# Technical Rundown
 
 Having a description on the Technical side of the project helps aid us in our development of Scripts for AI Behaviour, Player Interaction, Shaders and so-on. This section is dedicated to giving basic descriptions of more technical aspects of our project.
 
