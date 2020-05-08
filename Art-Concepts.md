@@ -36,6 +36,17 @@ Pitch Level Mockup created by _**Michael Cipriano**_
 ![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e6f5d4b993d2c05f4cb4888/813b79df3021321691358aaec9f52b95/Map_mockUp_PenguinThief.png)
 Pitch Map Mockup created by _**Michael Cipriano**_
 
+## UI Concepts (Sketches)
+
+![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d857206f72f0f4cab58/48ca01e41b0f2558045aa447058dfc1d/UI_Designs_-_02-04-2020-1.gif)
+UI Mockup Sketches 1 created by _**Darcy Wilson**_
+
+![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d857206f72f0f4cab58/390979b3282f4e83240b4501f1d07261/UI_Designs_-_02-04-2020-2.png)
+UI Mockup Sketches 2 created by _**Darcy Wilson**_
+
+![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d857206f72f0f4cab58/5239c95d958e98baa84b193d59875856/UI_Designs_-_02-04-2020-3.png)
+UI Mockup Sketches 3 created by _**Darcy Wilson**_
+
 ## UI Concepts (Screen Mockups)
 
 ![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d857206f72f0f4cab58/8daf3bf063b7bd45707c134200ba1ddc/uiMockupGroup1.png)
@@ -46,8 +57,11 @@ UI Screen Mockups created by _**Darcy Wilson**_
 
 ## Menu Concepts (Brainstorms/Mockups)
 
-![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d8de89b2d1ca7444b56/94b4fff0bbbc775aebfa381dcbcc4770/Menu_Brainstorm.gif)
+![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d8de89b2d1ca7444b56/4b175ffcd88e9bcf9ca35db61e099412/Menu_Brainstorm.png)
 Menu System Brainstorm created by _**Darcy Wilson**_
 
-![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d8de89b2d1ca7444b56/c4f6b177027acf8e5f94c4b4c793ad16/Menu_Designs_1-1.gif)
+![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d8de89b2d1ca7444b56/255e808c29b4a7a5d63f4141691bb931/Menu_Designs_1-1.png)
 Menu Mockup 1 created by _**Darcy Wilson**_
+
+![](https://trello-attachments.s3.amazonaws.com/5e6ee73fa086cf226ef47f8d/5e7d7d8de89b2d1ca7444b56/23aaf8560928299a1c540e9371bc5253/Menu_Designs_1-2.png)
+Menu Mockup 2 created by _**Darcy Wilson**_
