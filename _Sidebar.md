@@ -3,6 +3,11 @@
 * [Project Description](https://github.com/Maige12/Penquin-Thief/wiki#project-description)
 
 **Art Information**
+* [Story & Characters](https://github.com/Maige12/Penquin-Thief/wiki/Story-&-Characters#story--characters)
+    * [Characters](https://github.com/Maige12/Penquin-Thief/wiki/Story-&-Characters#characters)
+        * [Night Guard](https://github.com/Maige12/Penquin-Thief/wiki/Story-&-Characters#night-guard)
+        * [Penguin](https://github.com/Maige12/Penquin-Thief/wiki/Story-&-Characters#penguin)
+    * [Story](https://github.com/Maige12/Penquin-Thief/wiki/Story-&-Characters#story)
 * [Art Inspirations](https://github.com/Maige12/Penquin-Thief/wiki/Art-Inspirations#art-inspirations)
     * [Tim Burton Films/Luigi's Mansion](https://github.com/Maige12/Penquin-Thief/wiki/Art-Inspirations#tim-burton-filmsluigis-mansion)
     * [Low-Poly Games](https://github.com/Maige12/Penquin-Thief/wiki/Art-Inspirations#low-poly-games)
@@ -17,3 +22,10 @@
     * [UI Concepts (Screen Mockups)](https://github.com/Maige12/Penquin-Thief/wiki/Art-Concepts#ui-concepts-screen-mockups)
         * [UI Screen Mockup Writeup](https://github.com/Maige12/Penquin-Thief/wiki/Art-Concepts#ui-screen-mockup-writeup)
     * [Menu Concepts (Brainstorms/Mockups)](https://github.com/Maige12/Penquin-Thief/wiki/Art-Concepts#menu-concepts-brainstormsmockups)
+* [3D Asset List](https://github.com/Maige12/Penquin-Thief/wiki/3D-Asset-List#3d-asset-list)
+    * [Current Asset Examples](https://github.com/Maige12/Penquin-Thief/wiki/3D-Asset-List#current-asset-examples)
+
+**Gameplay Information**
+* [Project Goals](* [3D Asset List](https://github.com/Maige12/Penquin-Thief/wiki/3D-Asset-List#3d-asset-list))
+    * [Design Pillars](https://github.com/Maige12/Penquin-Thief/wiki/Project-Goals#design-pillars)
+    * [First 5 Minutes](https://github.com/Maige12/Penquin-Thief/wiki/Project-Goals#first-5-minutes)
