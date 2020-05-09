@@ -1,4 +1,7 @@
 # Style Guide
+The Style Guide is a short guide outlining the various methods that will be used to create assets for this project. It gives a Guide as to how assets should be exported, textured, imported and so on, allowing us to refer to this Guide if we are ever stuck on what to do.
+
+_**NOTE:**_ Some sections of this Style Guide are subject to change
 
 ## 3D Modelling
 ### UV MAPS:
