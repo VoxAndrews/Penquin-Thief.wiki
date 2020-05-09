@@ -26,11 +26,6 @@
     * Preparing Humanoid Assets for export
         * https://docs.unity3d.com/2019.2/Documentation/Manual/UsingHumanoidChars.html 
 
-### 3D MODEL EXAMPLES:
-* _**What will 3D Models look like:**_
-    * 3D Models should have a low poly-count so that it takes more advantage of the textures and stylised models
-* -PLACE EXAMPLE IMAGES HERE-
-
 ## Concept Art
 ### COLOUR GUIDELINES:
 * _**What colours will be used (Primary, Complimentary, etc.):**_
