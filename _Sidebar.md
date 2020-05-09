@@ -77,6 +77,7 @@
         * [Model Export Settings](https://github.com/Maige12/Penquin-Thief/wiki/Style-Guide#model-export-settings)
     * [Unity](https://github.com/Maige12/Penquin-Thief/wiki/Style-Guide#unity)
         * [Scene Lighting](https://github.com/Maige12/Penquin-Thief/wiki/Style-Guide#scene-lighting)
+        * [Unity Version](https://github.com/Maige12/Penquin-Thief/wiki/Style-Guide#unity-version)
 * [Target Audience](https://github.com/Maige12/Penquin-Thief/wiki/Target-Audience#target-audience)
     * [Personas](https://github.com/Maige12/Penquin-Thief/wiki/Target-Audience#personas)
         * [Emily](https://github.com/Maige12/Penquin-Thief/wiki/Target-Audience#emily)
