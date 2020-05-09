@@ -90,3 +90,6 @@ _**NOTE:**_ Some sections of this Style Guide are subject to change
 * _**Useful Resources:**_
     * Toon Shader
         * https://roystan.net/articles/toon-shader.html 
+### UNITY VERSION:
+* _**What Version of Unity will be used:**_
+    * When working on this project, _**Unity 2019.2**_ should be used to ensure compatibility among development branches
