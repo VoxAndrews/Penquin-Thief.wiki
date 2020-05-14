@@ -93,3 +93,11 @@ _**NOTE:**_ Some sections of this Style Guide are subject to change
 ### UNITY VERSION:
 * _**What Version of Unity will be used:**_
     * When working on this project, _**Unity 2019.2**_ should be used to ensure compatibility among development branches
+
+## Scripting
+### Formatting:
+* _**How should I format my Script Files:**_
+    * At the top of the _**Script File**_, there should be a section giving the _**Name of the File**_ (Including _**Version Number**_, and _**Date of Inception**_ for that version), any _**Notes**_ needed to be seen before working on the file, a _**Description**_ of what the file does, a _**Changelog**_ and any _**Known Bugs**_.
+        * ![](https://i.imgur.com/oKrDF7G.png)
+    * At the bottom of the _**Script File**_, there should be a section dedicated to _**References**_. These will be links to any documentation for _**Unity/C# Functions, Variable Types, Properties,**_ etc. that are used. This will help in case people need to refer back to this information if something breaks or if someone else is unsure of how it works.
+        * ![](https://i.imgur.com/7XXAZdR.png) 
