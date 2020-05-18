@@ -30,7 +30,7 @@ _**NOTE:**_ Some sections of this Style Guide are subject to change
     * _**Node History can cause problems**_ sometimes with exports into Unity from Maya. 
         * In Maya, select _**Edit > Delete by Type > Non-Deformer History**_ and then re-export the model
     * _**Set visibility value on a node**_, not a shape as it cannot be animated or exported to the FBX File
-    * _**THIS SECTION ONLY APPLIES IF YOU ARE USING METERS IN MAYA INSTEAD OF CENTIMETERS, DO NOT DO THIS IF YOUR PREFERENCES ARE ALREADY SET TO CENTIMETERS, PLEASE CHECK!**_
+    * _**THE INFORMATION BELOW ONLY APPLIES IF YOU ARE USING METERS IN MAYA INSTEAD OF CENTIMETERS, DO NOT DO THIS IF YOUR PREFERENCES ARE ALREADY SET TO CENTIMETERS, PLEASE CHECK!**_
         * Unity uses a _**0.01 Scale Factor**_, do not change the _**Working Units**_ in Maya from Meters. Instead when in the _**FBX Export Window**_, set export settings to _**Centimeters**_. This makes sure when models are imported to Unity; they are scaled correctly.
             * ![](https://i.imgur.com/gspI1iB.png)
                 * https://knowledge.autodesk.com/support/maya/getting-started/caas/CloudHelp/cloudhelp/2018/ENU/Maya-DataExchange/files/GUID-DAB74E5F-58D2-49E7-B919-BED413F44FDE-htm.html 
