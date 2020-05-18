@@ -17,14 +17,23 @@ _**NOTE:**_ Some sections of this Style Guide are subject to change
 
 ### EXPORTING 3D MODELS:
 * _**What settings to use when Exporting to Unity from Maya:**_
+    * Make sure when you start up that your Preferences are set to _**CENTIMETERS**_ (Should be by Default but make sure in case) (Go to _**Windows > Settings/Preferences > Preferences > Settings**_). This makes it so we don't have to change the Units when exporting to FBX.
+        * ![](https://i.imgur.com/0JmjJHQ.png)
+    * Create **_TWO_** blocks, one the _**PENGUINS SIZE**_ and the other the _**NIGHTGUARDS SIZE**_ (Refer to [Height Chart](https://camo.githubusercontent.com/206ad7c9f3628a2261c9f7bd72029d062f9dc7f4/68747470733a2f2f7472656c6c6f2d6174746163686d656e74732e73332e616d617a6f6e6177732e636f6d2f3565366565373366613038366366323236656634376638642f3565623235353932653064313436343963333963343534342f64393863366536613333663835313134336431636666323933663465393263642f48656967687443686172745f332e706e67)) to use as _**HEIGHT REFERENCES**_ for objects
     * Unity can take data from Maya (_**.mb or .ma**_) using the _**FBX File Format**_
         * https://docs.unity3d.com/2019.2/Documentation/Manual/HOWTO-ImportObjectsFrom3DApps.html#Maya
+    * Make sure to _**COMBINE**_ all objects in a scene before Exporting
+        * Will cause issues in Unity's Hierarchy if not done
+    * Make sure the objects you export are set to position _**0, 0, 0**_ and the _**PIVOT POINT**_ is in the _**CENTER-LOWEST**_ section of the model
+        * Will ensure objects are easier to move around/positioned properly
     * _**Unity only supports Polygons**_, if using _**NURBS surfacers**_ or _**Patches**_, convert to _**Polygons**_
     * _**Node History can cause problems**_ sometimes with exports into Unity from Maya. 
         * In Maya, select _**Edit > Delete by Type > Non-Deformer History**_ and then re-export the model
     * _**Set visibility value on a node**_, not a shape as it cannot be animated or exported to the FBX File
-    * Unity uses a _**0.01 Scale Factor**_, do not change the _**Working Units**_ in Maya from Meters. Instead when in the _**FBX Export Window**_, set export settings to _**Centimeters**_. This makes sure when models are imported to Unity; they have a Scale Factor of 1 instead of 0.01.
-        * https://knowledge.autodesk.com/support/maya/getting-started/caas/CloudHelp/cloudhelp/2018/ENU/Maya-DataExchange/files/GUID-DAB74E5F-58D2-49E7-B919-BED413F44FDE-htm.html 
+    * _**THIS SECTION ONLY APPLIES IF YOU ARE USING METERS IN MAYA INSTEAD OF CENTIMETERS**_
+        * Unity uses a _**0.01 Scale Factor**_, do not change the _**Working Units**_ in Maya from Meters. Instead when in the _**FBX Export Window**_, set export settings to _**Centimeters**_. This makes sure when models are imported to Unity; they are scaled correctly.
+            * ![](https://i.imgur.com/gspI1iB.png)
+                * https://knowledge.autodesk.com/support/maya/getting-started/caas/CloudHelp/cloudhelp/2018/ENU/Maya-DataExchange/files/GUID-DAB74E5F-58D2-49E7-B919-BED413F44FDE-htm.html 
 * _**Useful Resources:**_
     * Preparing Humanoid Assets for export
         * https://docs.unity3d.com/2019.2/Documentation/Manual/UsingHumanoidChars.html 
