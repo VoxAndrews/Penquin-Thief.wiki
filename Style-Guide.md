@@ -10,8 +10,12 @@ _**NOTE:**_ Some sections of this Style Guide are subject to change
 
 ### 3D MODEL SCALING:
 * _**What Scale should 3D Models follow:**_
+    * Make sure your _**WORKING UNITS**_ are set correctly to _**METERS**_ before you start modelling (Refer to [EXPORTING 3D MODELS](https://github.com/Maige12/Penquin-Thief/wiki/Style-Guide#exporting-3d-models) for more information)
     * When creating 3D models, we should be basing the Scale off of the heights of the Penguin and Security Guard
-        * Until we generate those character models/establish sizes, we can work by eye and then reconfigure them once character sizes are confirmed.
+        * Create _**TWO BLOCK PRIMITIVES**_ in Maya, make one the height of the _**Night Guard (150cm)**_ and the other the height of the _**Penguin (80cm)**_
+        * The Penguin currently has a jump height of _**45 CENTIMETERS**_.
+            * Any objects you _**WANT**_ the Penguin to be able to jump onto should be _**40 CENTIMETERS AND BELOW**_.
+            * Any objects you _**DON'T WANT**_ the Penguin to be able to jump onto should be _**50 CENTIMETERS AND ABOVE**_.
     * Unity’s physics and lighting systems expect _**1 meter in the game world**_ to be _**1 unit in the imported Model file**_.
         * https://docs.unity3d.com/2019.2/Documentation/Manual/CreatingDCCAssets.html
 
