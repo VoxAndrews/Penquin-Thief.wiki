@@ -16,6 +16,9 @@ _**NOTE:**_ Some sections of this Style Guide are subject to change
         * The Penguin currently has a jump height of _**45 CENTIMETERS**_.
             * Any objects you _**WANT**_ the Penguin to be able to jump onto should be _**40 CENTIMETERS AND BELOW**_.
             * Any objects you _**DON'T WANT**_ the Penguin to be able to jump onto should be _**50 CENTIMETERS AND ABOVE**_.
+    * You should _**NOT**_ need to resize objects in Unity. They should be sized correctly in Maya
+        * Some resizing is fine, but if you need to make an object _**100 TIMES**_ bigger then what it is when you import it, then there's a problem with the scale or it has been imported into the Hierarchy attached to something
+            * Sometimes when moving something from the Assets folder to the Hierarchy, if it is parented to something, it will take on weird size attributes. Make sure to try to import any objects into the Hierarchy by placing it in an empty space and then moving it to where to want in the Hierarchy to prevent this
     * Unity’s physics and lighting systems expect _**1 meter in the game world**_ to be _**1 unit in the imported Model file**_.
         * https://docs.unity3d.com/2019.2/Documentation/Manual/CreatingDCCAssets.html
 
