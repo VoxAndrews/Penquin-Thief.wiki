@@ -24,21 +24,6 @@ _**NOTE:**_ Some sections of this Style Guide are subject to change
 
 ### EXPORTING 3D MODELS:
 * _**What settings to use when Exporting to Unity from Maya:**_
-    * Unity uses _**METERS**_ by default (1 Unity Unit = 1 Metric Meter), so that means by default you should set your Maya _**WORKING UNITS**_ to _**METERS**_. Here's a guide to changing your Units to meters, or exporting your FBX File with a Meter Scale.
-    * _**USING METERS**_
-        * Maya will Default to _**CENTIMETERS**_, so make sure you change it to _**METERS**_ when starting a new model file. Go to your Preferences (Go to _**Windows > Settings/Preferences > Preferences > Settings**_) and change your _**WORKING UNITS**_ from _**CENTIMETERS**_ to _**METERS**_. This should ensure a _**1 TO 1**_ Scale with the Unity & Maya Units.
-            * ![](https://i.imgur.com/0JmjJHQ.png)
-        * Once you have finished your model and are ready to export, export the file as an FBX File. Go through the FBX Export Menu and make sure your Units are set to _**AUTOMATIC**_.
-            * ![](https://i.imgur.com/cbnWeHv.png)
-    * _**USING CENTIMETERS (REQUIRES FBX UNIT CHANGE)**_
-        * Make sure when you start up that your Preferences are set to _**CENTIMETERS**_ (Should be by Default but make sure in case) (Go to _**Windows > Settings/Preferences > Preferences > Settings**_). The Units will need to be changed in the FBX Export stage, but _**DO NOT**_ change your working Units from _**CENTIMETERS**_.
-            * ![](https://i.imgur.com/0JmjJHQ.png)
-        * Once you have finished your model and are ready to export, export the file as an FBX File. Go through the FBX Export Menu and make sure to turn off _**AUTOMATIC**_ and set your _**FILE UNITS**_ to _**METERS**_.
-            * ![](https://i.imgur.com/t6YzHAK.png)
-    * _**CHECKING UNITY SCALE**_
-        * Once the model has been exported, import it into Unity and Click on the Model in the Unity Project Folder (Do this in Unity itself, not through Windows). Make sure you're in the _**MODEL**_ section of your exported model in the _**INSPECTOR**_ and check the _**CONVERT UNITS**_ (Should be '_**1m (File) to 1m (Unity)**_'). If your Model was in _**METERS**_ and was 1 in the X-Direction in Maya, it should be 1 in the X-Direction in Unity as well. If your Model was in _**CENTIMETERS**_ and was 1 in the X-Direction in Maya, it should be 0.1 in the X-Direction in Unity (As the Unity Units have converted the Maya Units into their Meter Equivelants, giving you the _**TRUE**_ Unity units of the model).
-            * ![](https://i.imgur.com/SjsOgCY.png)
-    * Create **_TWO_** blocks, one the _**PENGUINS SIZE**_ and the other the _**NIGHTGUARDS SIZE**_ (Refer to [Height Chart](https://camo.githubusercontent.com/206ad7c9f3628a2261c9f7bd72029d062f9dc7f4/68747470733a2f2f7472656c6c6f2d6174746163686d656e74732e73332e616d617a6f6e6177732e636f6d2f3565366565373366613038366366323236656634376638642f3565623235353932653064313436343963333963343534342f64393863366536613333663835313134336431636666323933663465393263642f48656967687443686172745f332e706e67)) to use as _**HEIGHT REFERENCES**_ for objects
     * Unity can take data from Maya (_**.mb or .ma**_) using the _**FBX File Format**_
         * https://docs.unity3d.com/2019.2/Documentation/Manual/HOWTO-ImportObjectsFrom3DApps.html#Maya
     * Make sure to _**COMBINE**_ all objects in a scene before Exporting
@@ -49,6 +34,24 @@ _**NOTE:**_ Some sections of this Style Guide are subject to change
     * _**Node History can cause problems**_ sometimes with exports into Unity from Maya. 
         * In Maya, select _**Edit > Delete by Type > Non-Deformer History**_ and then re-export the model
     * _**Set visibility value on a node**_, not a shape as it cannot be animated or exported to the FBX File
+    * Unity uses _**METERS**_ by default (1 Unity Unit = 1 Metric Meter), so that means by default you should set your Maya _**WORKING UNITS**_ to _**METERS**_. Here's a guide to changing your Units to meters, or exporting your FBX File with a Meter Scale.
+    * _**USING METERS**_
+        * Maya will Default to _**CENTIMETERS**_, so make sure you change it to _**METERS**_ when starting a new model file. Go to your Preferences (Go to _**Windows > Settings/Preferences > Preferences > Settings**_) and change your _**WORKING UNITS**_ from _**CENTIMETERS**_ to _**METERS**_. This should ensure a _**1 TO 1**_ Scale with the Unity & Maya Units.
+            * ![](https://i.imgur.com/0JmjJHQ.png)
+        * Once you have finished your model and are ready to export, export the file as an FBX File. Go through the FBX Export Menu and make sure your Units are set to _**AUTOMATIC**_.
+            * ![](https://i.imgur.com/cbnWeHv.png)
+        * If you have textures applied to the model, make sure you the _**EMBED MEDIA**_ checkbox to have the Textures/Materials be exported with the model.
+            * ![](https://i.imgur.com/6U7O5fN.png)
+    * _**USING CENTIMETERS (REQUIRES FBX UNIT CHANGE)**_
+        * Make sure when you start up that your Preferences are set to _**CENTIMETERS**_ (Should be by Default but make sure in case) (Go to _**Windows > Settings/Preferences > Preferences > Settings**_). The Units will need to be changed in the FBX Export stage, but _**DO NOT**_ change your working Units from _**CENTIMETERS**_.
+            * ![](https://i.imgur.com/0JmjJHQ.png)
+        * Once you have finished your model and are ready to export, export the file as an FBX File. Go through the FBX Export Menu and make sure to turn off _**AUTOMATIC**_ and set your _**FILE UNITS**_ to _**METERS**_.
+            * ![](https://i.imgur.com/t6YzHAK.png)
+        * If you have textures applied to the model, make sure you the _**EMBED MEDIA**_ checkbox to have the Textures/Materials be exported with the model.
+            * ![](https://i.imgur.com/6U7O5fN.png)
+    * _**CHECKING UNITY SCALE**_
+        * Once the model has been exported, import it into Unity and Click on the Model in the Unity Project Folder (Do this in Unity itself, not through Windows). Make sure you're in the _**MODEL**_ section of your exported model in the _**INSPECTOR**_ and check the _**CONVERT UNITS**_ (Should be '_**1m (File) to 1m (Unity)**_'). If your Model was in _**METERS**_ and was 1 in the X-Direction in Maya, it should be 1 in the X-Direction in Unity as well. If your Model was in _**CENTIMETERS**_ and was 1 in the X-Direction in Maya, it should be 0.1 in the X-Direction in Unity (As the Unity Units have converted the Maya Units into their Meter Equivelants, giving you the _**TRUE**_ Unity units of the model).
+            * ![](https://i.imgur.com/SjsOgCY.png)
 * _**Useful Resources:**_
     * Preparing Humanoid Assets for export
         * https://docs.unity3d.com/2019.2/Documentation/Manual/UsingHumanoidChars.html 
@@ -125,3 +128,4 @@ _**NOTE:**_ Some sections of this Style Guide are subject to change
         * ![](https://i.imgur.com/oKrDF7G.png)
     * At the bottom of the _**Script File**_, there should be a section dedicated to _**References**_. These will be links to any documentation for _**Unity/C# Functions, Variable Types, Properties,**_ etc. that are used. This will help in case people need to refer back to this information if something breaks or if someone else is unsure of how it works.
         * ![](https://i.imgur.com/7XXAZdR.png) 
+    * _**COMMENT YOUR SCRIPTS!**_ Other programmers should be able to understand your code without needing to ask you, a good practice to get into is to comment each of your variables/functions so people other than you know what they do.
