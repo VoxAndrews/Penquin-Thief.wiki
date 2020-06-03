@@ -142,3 +142,7 @@ _**NOTE:**_ Some sections of this Style Guide are subject to change
         * Once all updates have been pulled from the Origin, you are free to start working and Pushing your own work to the Origin!
             * Optionally, if you think the file you are working on is going to have people working on it back and forth, let people in the Discord know your working on that file specifically.
             * If your working in the Game Repository and want to work without there being as many conflicts, create your own scene file in the _**Penguin Thief**_ Unity Project (_**Penquin-Thief -> Unity Project -> Penguin Thief**_)
+
+### Updating Files:
+* _**If I'm making Updated versions of a file, should I make a subdirectory:**_
+    * _**NO, PLEASE, DON'T MAKE MY MISTAKE!**_ There was an issue in the past in regards to this, too many files being added will blow out the size of the Repo. If you're going to update a file, update the already existing one, remember, every commit you make is a separate file system, we want to try to reduce the size as much as we can.
