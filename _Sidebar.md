@@ -82,6 +82,7 @@
         * [Formatting](https://github.com/Maige12/Penquin-Thief/wiki/Style-Guide#formatting)
     * [Github](https://github.com/Maige12/Penquin-Thief/wiki/Style-Guide#github)
         * [Starting Up](https://github.com/Maige12/Penquin-Thief/wiki/Style-Guide#starting-up)
+        * [Updating Files](https://github.com/Maige12/Penquin-Thief/wiki/Style-Guide#updating-files)
 * [Target Audience](https://github.com/Maige12/Penquin-Thief/wiki/Target-Audience#target-audience)
     * [Personas](https://github.com/Maige12/Penquin-Thief/wiki/Target-Audience#personas)
         * [Emily](https://github.com/Maige12/Penquin-Thief/wiki/Target-Audience#emily)
