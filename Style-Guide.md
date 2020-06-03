@@ -129,3 +129,16 @@ _**NOTE:**_ Some sections of this Style Guide are subject to change
     * At the bottom of the _**Script File**_, there should be a section dedicated to _**References**_. These will be links to any documentation for _**Unity/C# Functions, Variable Types, Properties,**_ etc. that are used. This will help in case people need to refer back to this information if something breaks or if someone else is unsure of how it works.
         * ![](https://i.imgur.com/7XXAZdR.png) 
     * _**COMMENT YOUR SCRIPTS!**_ Other programmers should be able to understand your code without needing to ask you, a good practice to get into is to comment each of your variables/functions so people other than you know what they do.
+
+## Github
+### Starting Up:
+* _**What should I do when starting for the day:**_
+    * Before you start coding, scripting, making new models or anything, jump onto _**GITHUB DESKTOP**_ and follow the following steps:
+        * Open GitHub Desktop
+        * Open the Directory that you will be using 
+            * Penquin-Thief for the Game, PenguinThiefArt for the Art
+        * On the Menu Bar at the top, select _**REPOSITORY**_, and then _**PULL**_
+            * This will allow you to pull the latest files which have been updated so there is hopefully minimal conflicts
+        * Once all updates have been pulled from the Origin, you are free to start working and Pushing your own work to the Origin!
+            * Optionally, if you think the file you are working on is going to have people working on it back and forth, let people in the Discord know your working on that file specifically.
+            * If your working in the Game Repository and want to work without there being as many conflicts, create your own scene file in the _**Penguin Thief**_ Unity Project (_**Penquin-Thief -> Unity Project -> Penguin Thief**_)
